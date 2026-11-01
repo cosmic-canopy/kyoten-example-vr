@@ -1,0 +1,12 @@
+import { core::println, kyoten::version };
+
+// The VR example, for Meta Quest: a game built on kyoten the way any game would be, and a starting point a developer
+// can download from the engine manager. How kyoten reaches the headset (WebXR in the Quest browser, or OpenXR in a
+// native Android build) is decided in kyoten's design spike (docs/design/xr.md in the kyoten repository). Until
+// then this builds and runs on the desktop like any example.
+fn uint8 main()
+{
+    println(s: "vr example (Meta Quest), on kyoten");
+    println(s: version());
+    return 0;
+}
