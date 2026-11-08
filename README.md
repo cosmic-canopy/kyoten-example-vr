@@ -12,15 +12,15 @@ or XR binding yet, so that design is new ground.
 ## Building it today
 
 **Each kyoten example is its own repository.** The engine is not published yet, so this one depends on it by path
-(`"kyoten": { "path": "../../engine" }`) and builds **inside a kyoten checkout, as `games/vr`**. kyoten's `.gitignore`
-leaves `games/` out, so examples never weigh on an engine-only checkout.
+(`"kyoten": { "path": "../../../engine" }`) and builds **inside a kyoten checkout, as `examples/games/vr`**. kyoten's `.gitignore`
+leaves `examples/games/` out, so examples never weigh on an engine-only checkout.
 
 ```sh
-git clone <kyoten-url> kyoten
+git clone https://github.com/cosmic-canopy/kyoten.git kyoten
 cd kyoten
-git clone <kyoten-vr-url> games/vr
-kama pkg install games/vr/kama.json
-kama run games/vr/kama.json             # prints "vr example (Meta Quest), on kyoten"
+git clone https://github.com/cosmic-canopy/kyoten-example-vr.git examples/games/vr
+kama pkg install examples/games/vr/kama.json
+kama run examples/games/vr/kama.json            # prints "vr example (Meta Quest), on kyoten"
 ```
 
 Licensed under either of [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
